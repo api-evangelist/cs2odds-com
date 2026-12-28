@@ -66,7 +66,7 @@
 
 CS2Odds provides free, keyless historical Counter-Strike 2 match odds and results. It aggregates odds from multiple bookmakers, showing opening and closing prices, odds movement, and final outcomes for each match. The service offers a public API that returns match data without requiring authentication, but requires an identifiable User-Agent and attribution link as per the provider's terms.
 
-**Areas:** Company · Odds · Counter-Strike · Sports · Betting · API
+**Areas:** Company · Odds · Counter-Strike · Sports · Betting
 
 ## CS2Odds on APIs.io
 
@@ -74,11 +74,23 @@ Everything profiled for CS2Odds is published on APIs.io rather than in this repo
 
 ### APIs (1)
 
-- [CS2Odds API](https://apis.io/apis/cs2odds-com/cs2odds-api/) — Free public API providing historical CS2 match odds and results without authentication.
+- [CS2Odds Matches API](https://apis.io/apis/cs2odds-com/cs2odds-com-matches-api/) — The Matches API from CS2Odds, for matches.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [CS2Odds Agentic Access](https://apis.io/agentic-access/cs2odds-com/cs2odds-com-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [CS2Odds API Rules](https://apis.io/rules/cs2odds-com/cs2odds-com-rules/)
 
 #### Security (1)
 
@@ -95,32 +107,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 6.1** — minimal · rubric 0.30.0 · scored 2026-12-20
+**Kin Score 27.4** — thin · rubric 0.43.0 · scored 2026-12-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 64.3 |
-| Contract quality | 0.0 |
-| Contract governance | 0.0 |
+| Discoverability | 73.2 |
+| Contract quality | 41.3 |
+| Contract governance | 65.5 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 9.5 |
+| Developer ergonomics | 15.6 |
 | Access clarity | 0.0 |
 
-**Agent readiness 3.0** — human-only
+**Agent readiness 20.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | — |
-| Agentic Access | — |
+| Spec Presence | yes |
+| Agentic Access | unknown |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | — |
+| Agent Skills | documented (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
@@ -136,8 +148,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
 
-**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 6.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/cs2odds-com/](https://apis.io/providers/cs2odds-com/).
 
